@@ -1,0 +1,36 @@
+/* BODY */
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* INPUT FIELDS */
+input {
+    padding: 8px;
+    width: 200px;
+}
+
+/* FOCUS EFFECT */
+input:focus {
+    border: 2px solid blue;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT */
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* RESULT TEXT */
+#result {
+    font-size: 20px;
+    margin-top: 20px;
+}

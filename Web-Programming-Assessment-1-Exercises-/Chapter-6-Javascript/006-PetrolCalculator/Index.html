@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Petrol Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TITLE -->
+    <h1>Petrol Calculator</h1>
+
+    <!-- INPUT: COST PER LITRE -->
+    <label>Cost per litre:</label><br>
+    <input type="number" id="cost" value="1.72" step="0.01"><br><br>
+
+    <!-- INPUT: LITRES -->
+    <label>Litres purchased:</label><br>
+    <input type="number" id="litres" value="0"><br><br>
+
+    <!-- BUTTON -->
+    <button onclick="calculateTotal()">Calculate Total</button>
+
+    <!-- RESULT -->
+    <p id="result">Total: $0.00</p>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

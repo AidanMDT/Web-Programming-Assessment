@@ -1,0 +1,106 @@
+/* BODY */
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* NAV */
+nav {
+    background-color: #6d8bb3;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+/* TOP BAR */
+.top {
+    display: flex;
+}
+
+.title {
+    width: 30%;
+    background-color: #d6d0c5;
+    padding: 30px;
+    font-size: 30px;
+}
+
+.month {
+    width: 70%;
+    background-color: #d6d0c5;
+    text-align: center;
+    font-size: 40px;
+    padding: 30px;
+}
+
+/* MAIN LAYOUT */
+main {
+    display: flex;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 30%;
+    background-color: #d6d0c5;
+    padding: 20px;
+}
+
+.left h2 {
+    background-color: #6d8bb3;
+    color: white;
+    padding: 10px;
+}
+
+/* BUTTON */
+button {
+    margin: 10px 0;
+    padding: 8px;
+}
+
+/* CALENDAR */
+.calendar {
+    width: 70%;
+}
+
+/* DAYS ROW */
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: #5a6fa3;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* DATES GRID */
+.dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.dates div {
+    border: 1px solid #aaa;
+    height: 80px;
+    padding: 5px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #6d8bb3;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ARROWS */
+.arrows {
+    margin-top: 10px;
+}
+
+.arrows button {
+    margin: 5px;
+}

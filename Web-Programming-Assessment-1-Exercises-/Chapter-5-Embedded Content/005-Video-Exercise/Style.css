@@ -1,0 +1,12 @@
+body {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    height: 100vh;             /* full screen height */
+    margin: 0;
+}
+
+/* VIDEO SIZE */
+video {
+    width: 600px;
+}

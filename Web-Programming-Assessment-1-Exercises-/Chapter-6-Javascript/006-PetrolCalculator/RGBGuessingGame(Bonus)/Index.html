@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<html>
+<head>
+    <title>RGB Colour Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>RGB Colour Guessing Game</h1>
+
+    <!-- Short description -->
+    <p>Guess which colour matches the RGB value shown below. You have 3 lives!</p>
+
+    <!-- RGB value -->
+    <h2 id="rgbText">RGB(?, ?, ?)</h2>
+
+    <!-- Lives and Points -->
+    <p id="lives">Lives: 3</p>
+    <p id="score">Score: 0</p>
+
+    <!-- Colour boxes -->
+    <div class="colors">
+        <div class="box" onclick="checkAnswer(this)"></div>
+        <div class="box" onclick="checkAnswer(this)"></div>
+        <div class="box" onclick="checkAnswer(this)"></div>
+    </div>
+
+    <!-- Message -->
+    <p id="message"></p>
+
+    <!-- Reset button -->
+    <button onclick="startGame()">Restart Game</button>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

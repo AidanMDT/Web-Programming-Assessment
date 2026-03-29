@@ -1,0 +1,20 @@
+/* Center everything */
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Style images */
+img {
+    margin: 10px;
+    border: 2px solid black;
+
+    /* CSS FILTERS (requirement) */
+    filter: grayscale(50%);
+}
+
+/* Caption style */
+figcaption {
+    font-size: 14px;
+    margin-bottom: 20px;
+}

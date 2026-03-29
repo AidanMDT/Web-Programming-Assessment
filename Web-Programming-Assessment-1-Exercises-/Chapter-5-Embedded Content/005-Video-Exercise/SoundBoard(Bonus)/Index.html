@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<head>
+    <title>Audio Sampler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Audio Sampler</h1>
+    </header>
+
+    <main class="grid">
+
+        <div class="card" onclick="playSound('ahha')">
+            <p>Ah-Ha</p>
+        </div>
+
+        <div class="card" onclick="playSound('dan')">
+            <p>Dan</p>
+        </div>
+
+        <div class="card" onclick="playSound('back')">
+            <p>Back of the net</p>
+        </div>
+
+        <div class="card" onclick="playSound('bang')">
+            <p>Bang out of order</p>
+        </div>
+
+        <div class="card" onclick="playSound('email')">
+            <p>Email of the evening</p>
+        </div>
+
+        <div class="card" onclick="playSound('hello')">
+            <p>Hello Partridge</p>
+        </div>
+
+        <div class="card" onclick="playSound('egg')">
+            <p>I ate a scotch egg</p>
+        </div>
+
+        <div class="card" onclick="playSound('confused')">
+            <p>I'm confused</p>
+        </div>
+
+    </main>
+
+    <!-- AUDIO FILES -->
+    <audio id="ahha" src="audio/ah-ha.mp3"></audio>
+    <audio id="dan" src="audio/dan.mp3"></audio>
+    <audio id="back" src="audio/back-of-the-net.mp3"></audio>
+    <audio id="bang" src="audio/bangoutoforder.mp3"></audio>
+    <audio id="email" src="audio/emailoftheevening.mp3"></audio>
+    <audio id="hello" src="audio/hellopartridge.mp3"></audio>
+    <audio id="egg" src="audio/iateascotchegg.mp3"></audio>
+    <audio id="confused" src="audio/imconfused.mp3"></audio>
+
+    <script src="Index.js"></script>
+
+</body>
+
+</html>

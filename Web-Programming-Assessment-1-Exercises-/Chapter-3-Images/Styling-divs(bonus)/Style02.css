@@ -1,0 +1,28 @@
+/* A */
+#A {
+    border: 5px solid purple;
+    box-shadow: 10px 10px red;
+}
+
+/* B */
+#B {
+    border: 5px solid green;
+    box-shadow: inset 10px 10px black;
+}
+
+/* C */
+#C {
+    border: 5px solid orange;
+    border-radius: 20px;
+
+    /* simple layered effect */
+    box-shadow:
+        0 0 0 10px blue,
+        0 0 0 20px red,
+        0 0 0 30px green;
+}
+
+/* D */
+#D {
+    border: 5px solid brown;
+}

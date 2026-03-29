@@ -1,0 +1,40 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(45deg, #0f2027, #2c5364);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background: #ddd;
+    color: red;
+    padding: 10px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARDS */
+.card {
+    background: #ddd;
+    color: black;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    border: 5px solid black;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+    background: red;
+    color: white;
+}

@@ -1,0 +1,40 @@
+/* Style the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+}
+
+/* NAV BAR */
+.navbar {
+    background-color: black;
+    padding: 10px;
+}
+
+/* NAV LINKS */
+.navbar a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+/* HEADINGS */
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkred;
+}
+
+/* BUTTON STYLE LINK */
+.button-link {
+    background-color: blue;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+/* EXTRA CLASS (requirement: at least 2 classes) */
+.highlight {
+    color: green;
+}
